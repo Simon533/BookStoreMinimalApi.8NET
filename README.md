@@ -6,3 +6,5 @@ also another one https://github.com/FLDevelopers/AspnetCoreWebAPIwithJWT-Authent
 AAuth, password reset.logout, login and password changes https://www.youtube.com/watch?v=rOyoYPJhz24
 
 https://www.youtube.com/watch?v=RwQVRXEs370
+
+https://youtu.be/brxStRVyJiM
